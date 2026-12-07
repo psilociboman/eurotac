@@ -1,8 +1,8 @@
 {
-    "versao":  "0.7.2",
-    "build":  17,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.7.2/eurotac-0.7.2.apk",
+    "versao":  "0.8.0",
+    "build":  18,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.8.0/eurotac-0.8.0.apk",
     "novidades":  [
-                      "Quando sai uma versão nova, a app avisa e mostra o que mudou"
+                      "Mensagens: comunica-nos uma falha ou uma ideia e a resposta aparece na app (envelope no topo)"
                   ]
 }
