@@ -1,10 +1,8 @@
 {
-    "versao":  "0.12.0",
-    "build":  24,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.12.0/eurotac-0.12.0.apk",
+    "versao":  "0.12.1",
+    "build":  25,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.12.1/eurotac-0.12.1.apk",
     "novidades":  [
-                      "O Ordenado mostra os dias dos períodos em que tiveste licença; os dias sem licença aparecem com um cadeado",
-                      "A app guarda todas as tuas licenças: quando renovas, os meses que já tinhas pago continuam a aparecer",
-                      "Em «Convida colegas» vês quantos colegas o teu código ainda pode convidar"
+                      "Na 1.ª vez que abre, a app diz-nos que foi instalada (só a versão, nada teu), para sabermos quantos colegas a usam"
                   ]
 }
