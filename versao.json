@@ -1,8 +1,9 @@
 {
-    "versao":  "0.8.0",
-    "build":  18,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.8.0/eurotac-0.8.0.apk",
+    "versao":  "0.8.1",
+    "build":  19,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.8.1/eurotac-0.8.1.apk",
     "novidades":  [
-                      "Mensagens: comunica-nos uma falha ou uma ideia e a resposta aparece na app (envelope no topo)"
+                      "Logótipo novo: o cartão com o camião e as ondas do Bluetooth.",
+                      "O nome da app passa a escrever-se €uroTAC."
                   ]
 }
