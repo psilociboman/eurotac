@@ -1,9 +1,10 @@
 {
-    "versao":  "0.8.1",
-    "build":  19,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.8.1/eurotac-0.8.1.apk",
+    "versao":  "0.9.0",
+    "build":  20,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.9.0/eurotac-0.9.0.apk",
     "novidades":  [
-                      "Logótipo novo: o cartão com o camião e as ondas do Bluetooth.",
-                      "O nome da app passa a escrever-se €uroTAC."
+                      "Convida colegas: com a licença ativa tens um código de convite (ecrã Licença); cada colega que compra com ele ganha dias a mais e tu também",
+                      "Quem vai comprar pode escrever o código de convite de um colega no pedido de licença",
+                      "Já podes colar uma licença nova (prémio ou renovação) sem esperar que a atual acabe"
                   ]
 }
