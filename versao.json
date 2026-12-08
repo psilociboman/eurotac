@@ -1,9 +1,10 @@
 {
-    "versao":  "0.10.0",
-    "build":  22,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.10.0/eurotac-0.10.0.apk",
+    "versao":  "0.12.0",
+    "build":  24,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.12.0/eurotac-0.12.0.apk",
     "novidades":  [
-                      "O calendário do Ordenado marca-se sozinho pelo cartão: Int., Nac., Regresso e Casa saem das descargas e dos ficheiros .DDD",
-                      "Os dias que mudares à mão ficam como os deixaste, mesmo com descargas novas"
+                      "O Ordenado mostra os dias dos períodos em que tiveste licença; os dias sem licença aparecem com um cadeado",
+                      "A app guarda todas as tuas licenças: quando renovas, os meses que já tinhas pago continuam a aparecer",
+                      "Em «Convida colegas» vês quantos colegas o teu código ainda pode convidar"
                   ]
 }
