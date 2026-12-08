@@ -1,8 +1,9 @@
 {
-    "versao":  "0.9.1",
-    "build":  21,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.9.1/eurotac-0.9.1.apk",
+    "versao":  "0.10.0",
+    "build":  22,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.10.0/eurotac-0.10.0.apk",
     "novidades":  [
-                      "O aviso de versão nova aparece também quando voltas à app, sem teres de a fechar"
+                      "O calendário do Ordenado marca-se sozinho pelo cartão: Int., Nac., Regresso e Casa saem das descargas e dos ficheiros .DDD",
+                      "Os dias que mudares à mão ficam como os deixaste, mesmo com descargas novas"
                   ]
 }
