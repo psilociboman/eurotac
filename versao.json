@@ -1,10 +1,8 @@
 {
-    "versao":  "0.9.0",
-    "build":  20,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.9.0/eurotac-0.9.0.apk",
+    "versao":  "0.9.1",
+    "build":  21,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.9.1/eurotac-0.9.1.apk",
     "novidades":  [
-                      "Convida colegas: com a licença ativa tens um código de convite (ecrã Licença); cada colega que compra com ele ganha dias a mais e tu também",
-                      "Quem vai comprar pode escrever o código de convite de um colega no pedido de licença",
-                      "Já podes colar uma licença nova (prémio ou renovação) sem esperar que a atual acabe"
+                      "O aviso de versão nova aparece também quando voltas à app, sem teres de a fechar"
                   ]
 }
