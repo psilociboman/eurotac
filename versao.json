@@ -1,8 +1,8 @@
 {
-    "versao":  "0.12.1",
-    "build":  25,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.12.1/eurotac-0.12.1.apk",
+    "versao":  "0.12.2",
+    "build":  26,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.12.2/eurotac-0.12.2.apk",
     "novidades":  [
-                      "Na 1.ª vez que abre, a app diz-nos que foi instalada (só a versão, nada teu), para sabermos quantos colegas a usam"
+                      "Pequenas melhorias no design da app"
                   ]
 }
