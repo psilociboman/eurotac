@@ -1,14 +1,14 @@
 {
-    "versao":  "0.15.0",
-    "build":  30,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.15.0/eurotac-0.15.0.apk",
+    "versao":  "0.16.0",
+    "build":  31,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.16.0/eurotac-0.16.0.apk",
     "novidades":  [
-                      "Licença: os preços de 3 meses, 6 meses e 1 ano à vista, para escolheres o plano",
-                      "Botão «Pedir licença» (ou «Renovar»): abre o WhatsApp ou outra app com o teu código e o plano já escritos"
+                      "«Pedir licença» e «Renovar» abrem a nossa conversa no WhatsApp, com o teu código e o plano já escritos: é só mandar e juntar a foto do comprovativo"
                   ],
     "precos":  {
                    "3m":  5,
                    "6m":  8,
                    "1a":  12
-               }
+               },
+    "whatsapp":  "33768524453"
 }
