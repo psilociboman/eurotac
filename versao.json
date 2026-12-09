@@ -1,10 +1,14 @@
 {
-    "versao":  "0.14.1",
-    "build":  29,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.14.1/eurotac-0.14.1.apk",
+    "versao":  "0.15.0",
+    "build":  30,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.15.0/eurotac-0.15.0.apk",
     "novidades":  [
-                      "Calendário pelo cartão: o dia em que chegas a Portugal só fica Reg. se fores dormir a casa; se continuas a trabalhar no dia seguinte, fica Int.",
-                      "Chegada depois da meia-noite: o dia antes fica Int. e o Reg. passa para o dia em que chegas",
-                      "Hora de chegada certa: é a do fim de turno no tacógrafo"
-                  ]
+                      "Licença: os preços de 3 meses, 6 meses e 1 ano à vista, para escolheres o plano",
+                      "Botão «Pedir licença» (ou «Renovar»): abre o WhatsApp ou outra app com o teu código e o plano já escritos"
+                  ],
+    "precos":  {
+                   "3m":  5,
+                   "6m":  8,
+                   "1a":  12
+               }
 }
