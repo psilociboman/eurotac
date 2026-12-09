@@ -1,8 +1,17 @@
 {
-    "versao":  "0.12.2",
-    "build":  26,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.12.2/eurotac-0.12.2.apk",
+    "versao":  "0.14.0",
+    "build":  28,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.14.0/eurotac-0.14.0.apk",
     "novidades":  [
-                      "Pequenas melhorias no design da app"
+                      "Escolhe a tua empresa no Contrato (TDV ou só o contrato coletivo) e a app põe as regras dela",
+                      "Dia de regresso: as refeições contam pela hora de chegada (pequeno-almoço, almoço, jantar), que vem do cartão",
+                      "Toca sem largar num dia Reg. para corrigir a hora de chegada",
+                      "«Líquido pelo CCTV»: mostra quanto devias receber se a empresa pagar abaixo dos mínimos do contrato coletivo",
+                      "Subsídio de Natal no mês de entrada conta o mês inteiro",
+                      "Comparar com o recibo: cada diferença explica porquê (Certo, Falta dinheiro, A confirmar) com a cláusula do contrato coletivo",
+                      "Toca na cláusula para ler o texto do contrato",
+                      "Subsídio de Natal no mês de entrada conta o mês inteiro",
+                      "Descanso trabalhado: reconhece o acerto entre um mês e o seguinte",
+                      "Baixa numa só linha de faltas: a app confere o desconto pelo contrato coletivo"
                   ]
 }
