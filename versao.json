@@ -1,15 +1,17 @@
 {
-    "versao":  "0.17.0",
-    "build":  32,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.17.0/eurotac-0.17.0.apk",
+    "versao":  "0.20.0",
+    "build":  35,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.20.0/eurotac-0.20.0.apk",
     "novidades":  [
-                      "Ordenado para quem recebe ao km: em vez das diárias ou a somar a elas. Os km vêm sozinhos do cartão e podes corrigi-los (liga em Valores do contrato)",
-                      "Trocas de reboque: põe quanto a empresa paga por cada uma e marca-as no calendário, com um toque longo no dia"
+                      "Página Novidades: tudo o que a app faz e o que mudou em cada versão (em Definições)",
+                      "Aviso quando a licença está a acabar, com um botão para a renovares",
+                      "Pedir a licença e mandar o comprovativo do pagamento também por email"
                   ],
     "precos":  {
                    "3m":  5,
                    "6m":  8,
                    "1a":  12
                },
-    "whatsapp":  "33768524453"
+    "whatsapp":  "33768524453",
+    "email":  "eurotac.app@gmail.com"
 }
