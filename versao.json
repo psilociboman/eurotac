@@ -1,9 +1,9 @@
 {
-    "versao":  "0.22.3",
-    "build":  43,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.22.3/eurotac-0.22.3.apk",
+    "versao":  "0.22.4",
+    "build":  44,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.22.4/eurotac-0.22.4.apk",
     "novidades":  [
-                      "App mais pequena e mais leve: descarrega-se mais depressa e ocupa menos espaço no telemóvel"
+                      "Prazos e avisos: a carta tem agora duas validades, pesados e ligeiros"
                   ],
     "precos":  {
                    "3m":  5,
