@@ -1,9 +1,10 @@
 {
-    "versao":  "0.21.2",
-    "build":  39,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.21.2/eurotac-0.21.2.apk",
+    "versao":  "0.22.0",
+    "build":  40,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.22.0/eurotac-0.22.0.apk",
     "novidades":  [
-                      "A escrita ficou rápida em toda a app: recibo, contrato e ordenado"
+                      "Comparar com o recibo: dias de baixa e o valor descontado",
+                      "Comparar com o recibo: acertos de meses anteriores, para o valor do banco bater certo"
                   ],
     "precos":  {
                    "3m":  5,
