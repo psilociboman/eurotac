@@ -1,9 +1,9 @@
 {
-    "versao":  "0.22.1",
-    "build":  41,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.22.1/eurotac-0.22.1.apk",
+    "versao":  "0.22.3",
+    "build":  43,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.22.3/eurotac-0.22.3.apk",
     "novidades":  [
-                      "Convida colegas: prémios novos nos 3 e 6 meses (vê a tabela em Licença)"
+                      "App mais pequena e mais leve: descarrega-se mais depressa e ocupa menos espaço no telemóvel"
                   ],
     "precos":  {
                    "3m":  5,
