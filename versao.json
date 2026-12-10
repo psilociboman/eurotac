@@ -1,14 +1,9 @@
 {
-    "versao":  "0.21.1",
-    "build":  38,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.21.1/eurotac-0.21.1.apk",
+    "versao":  "0.21.2",
+    "build":  39,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.21.2/eurotac-0.21.2.apk",
     "novidades":  [
-                      "As tuas horas, pelo cartão: condução da semana, repouso semanal e o que vale a pena confirmar",
-                      "Dias por país e passagens de fronteira, com PDF do mês",
-                      "Dinheiro em falta: a soma de todos os recibos, com PDF para a empresa",
-                      "Previsão do ordenado: escolhe as noites fora e vê quanto vais receber",
-                      "Prazos e avisos, nas Definições: descarga, cartão, CAM, carta, ADR e passaporte",
-                      "Cópia de segurança, nas Definições: guarda tudo ou passa para outro telemóvel"
+                      "A escrita ficou rápida em toda a app: recibo, contrato e ordenado"
                   ],
     "precos":  {
                    "3m":  5,
