@@ -1,9 +1,10 @@
 {
-    "versao":  "0.22.4",
-    "build":  44,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.22.4/eurotac-0.22.4.apk",
+    "versao":  "0.23.0",
+    "build":  45,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.23.0/eurotac-0.23.0.apk",
     "novidades":  [
-                      "Prazos e avisos: a carta tem agora duas validades, pesados e ligeiros"
+                      "Cargas ADR, cargas e descargas feitas por ti e viradas: liga-as em Valores do contrato",
+                      "No calendário, toca sem largar num dia marcado para dizer quantas fizeste"
                   ],
     "precos":  {
                    "3m":  5,
