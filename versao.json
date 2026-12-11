@@ -1,10 +1,9 @@
 {
-    "versao":  "0.23.0",
-    "build":  45,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.23.0/eurotac-0.23.0.apk",
+    "versao":  "0.23.1",
+    "build":  46,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.23.1/eurotac-0.23.1.apk",
     "novidades":  [
-                      "Cargas ADR, cargas e descargas feitas por ti e viradas: liga-as em Valores do contrato",
-                      "No calendário, toca sem largar num dia marcado para dizer quantas fizeste"
+                      "Cargas, ADR, viradas e trocas de reboque: agora pões o valor e a quantidade do mês em Valores do contrato"
                   ],
     "precos":  {
                    "3m":  5,
