@@ -1,9 +1,10 @@
 {
-    "versao":  "0.23.1",
-    "build":  46,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.23.1/eurotac-0.23.1.apk",
+    "versao":  "0.24.0",
+    "build":  47,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.24.0/eurotac-0.24.0.apk",
     "novidades":  [
-                      "Cargas, ADR, viradas e trocas de reboque: agora pões o valor e a quantidade do mês em Valores do contrato"
+                      "Ordenado: férias no calendário, um dia de cada vez ou «Marcar férias» de um dia a outro",
+                      "Valores do contrato: fins de semana e feriados pagos sempre, nunca (só a diária) ou só com um mínimo de condução nesse dia (pelo cartão)"
                   ],
     "precos":  {
                    "3m":  5,
