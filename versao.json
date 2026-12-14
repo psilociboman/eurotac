@@ -1,13 +1,12 @@
 {
-    "versao":  "0.27.1",
-    "build":  53,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.27.1/eurotac-0.27.1.apk",
+    "versao":  "0.27.2",
+    "build":  54,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.27.2/eurotac-0.27.2.apk",
     "novidades":  [
-                      "O Atualizar descarrega e instala a versão nova dentro da app, com os passos à vista, e a app volta a abrir sozinha",
-                      "Antes de instalar, a app confirma que o ficheiro é igual ao publicado"
+                      "Ecrã do Tacógrafo mais simples: saiu «Dias por país»"
                   ],
-    "sha256":  "d52f92a27f6f05a746f4e445745308c41f2a41a15a1297f16454995c9ef9ee61",
-    "tamanho":  19505769,
+    "sha256":  "f77766e9fd257b4ba502112f52327abba9d1b4806b37db0b6f92d4fa9012252f",
+    "tamanho":  19483449,
     "precos":  {
                    "3m":  5,
                    "6m":  8,
