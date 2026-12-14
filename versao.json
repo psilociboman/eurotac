@@ -1,10 +1,13 @@
 {
-    "versao":  "0.26.1",
-    "build":  50,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.26.1/eurotac-0.26.1.apk",
+    "versao":  "0.27.1",
+    "build":  53,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.27.1/eurotac-0.27.1.apk",
     "novidades":  [
-                      "Sem licença, a etiqueta NOVO aparece nas linhas com cadeado e sai ao tocar"
+                      "O Atualizar descarrega e instala a versão nova dentro da app, com os passos à vista, e a app volta a abrir sozinha",
+                      "Antes de instalar, a app confirma que o ficheiro é igual ao publicado"
                   ],
+    "sha256":  "d52f92a27f6f05a746f4e445745308c41f2a41a15a1297f16454995c9ef9ee61",
+    "tamanho":  19505769,
     "precos":  {
                    "3m":  5,
                    "6m":  8,
