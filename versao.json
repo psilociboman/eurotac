@@ -1,12 +1,12 @@
 {
-    "versao":  "0.27.2",
-    "build":  54,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.27.2/eurotac-0.27.2.apk",
+    "versao":  "0.27.3",
+    "build":  55,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.27.3/eurotac-0.27.3.apk",
     "novidades":  [
-                      "Ecrã do Tacógrafo mais simples: saiu «Dias por país»"
+                      "."
                   ],
-    "sha256":  "f77766e9fd257b4ba502112f52327abba9d1b4806b37db0b6f92d4fa9012252f",
-    "tamanho":  19483449,
+    "sha256":  "306624cb17fe832059234913143a1f87c3475c116cca7910cc0ef7f8f2f5e854",
+    "tamanho":  19483385,
     "precos":  {
                    "3m":  5,
                    "6m":  8,
