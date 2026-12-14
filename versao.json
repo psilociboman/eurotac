@@ -1,13 +1,12 @@
 {
-    "versao":  "0.27.4",
-    "build":  56,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.27.4/eurotac-0.27.4.apk",
+    "versao":  "0.27.5",
+    "build":  57,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.27.5/eurotac-0.27.5.apk",
     "novidades":  [
-                      "Botão «Desemparelhar» no tacógrafo (Definições e Stoneridge), para emparelhar outra vez",
-                      "Stoneridge: a app procura o tacógrafo por perto e emparelha-o, sem passar pelo Bluetooth do telemóvel"
+
                   ],
-    "sha256":  "c1f89232cdb957669a549f66dd837dc4416bb88485d926a3cb633ba970e8c04c",
-    "tamanho":  19497577,
+    "sha256":  "ed4f8f7f66f7d10c1cefcd47474ce221cdcfbcfd99b9302954116f43d2ce05c2",
+    "tamanho":  19496493,
     "precos":  {
                    "3m":  5,
                    "6m":  8,
