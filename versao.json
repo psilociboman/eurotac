@@ -1,9 +1,9 @@
 {
-    "versao":  "0.25.0",
-    "build":  48,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.25.0/eurotac-0.25.0.apk",
+    "versao":  "0.26.0",
+    "build":  49,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.26.0/eurotac-0.26.0.apk",
     "novidades":  [
-                      "Tacógrafo: descarga do cartão nos Stoneridge SE5000 por Bluetooth (experimental)"
+                      "Funções novas com a etiqueta NOVO, até as abrires; em Novidades, um toque leva-te a cada uma"
                   ],
     "precos":  {
                    "3m":  5,
