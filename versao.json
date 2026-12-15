@@ -1,13 +1,12 @@
 {
-    "versao":  "0.29.0",
-    "build":  62,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.29.0/eurotac-0.29.0.apk",
+    "versao":  "0.29.1",
+    "build":  63,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.29.1/eurotac-0.29.1.apk",
     "novidades":  [
-                      "Prazos e avisos: validade do cartão de cidadão, com aviso antes de caducar",
-                      "Prazos e avisos: os documentos ainda longe do fim ficam a verde"
+                      "Botão «Procurar» nas Definições: a resposta aparece no próprio cartão, sem tapar nada"
                   ],
-    "sha256":  "d47e320d2ae8417c0dff6f431733e5f536c1105c2abe5ca63c3507ab56fd8fd7",
-    "tamanho":  19533117,
+    "sha256":  "e883aa50a945803ce99af30c53604e7b78903ef5c85bfde707994ec2672c0641",
+    "tamanho":  19535557,
     "precos":  {
                    "3m":  5,
                    "6m":  8,
