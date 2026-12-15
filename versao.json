@@ -1,13 +1,12 @@
 {
-    "versao":  "0.27.7",
-    "build":  59,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.27.7/eurotac-0.27.7.apk",
+    "versao":  "0.27.8",
+    "build":  60,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.27.8/eurotac-0.27.8.apk",
     "novidades":  [
-                      "Botão «Procurar versão nova» nas Definições: vê logo se há versão nova",
-                      "O aviso de versão nova aparece mais depressa ao voltar à app"
+
                   ],
-    "sha256":  "0d76f0ef6aadd0b48a6bc0827ff2f3b918a23cd60a05720210b6fdb7568fb842",
-    "tamanho":  19504301,
+    "sha256":  "709069815211ba34bd82ae8185f59c3faa2ab3b451992607371b384be18ea61d",
+    "tamanho":  19502645,
     "precos":  {
                    "3m":  5,
                    "6m":  8,
