@@ -1,12 +1,12 @@
 {
-    "versao":  "0.29.3",
-    "build":  65,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.29.3/eurotac-0.29.3.apk",
+    "versao":  "0.29.4",
+    "build":  66,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.29.4/eurotac-0.29.4.apk",
     "novidades":  [
-                      "Stoneridge (experimental): a app tenta mais maneiras de pedir o cartão e o registo diz em que passo parou"
+                      "Prazos e avisos: a validade do cartão do condutor também se escreve à mão, para o cartão novo que ainda não foi descarregado"
                   ],
-    "sha256":  "369649637cb112124d70d83a682e39346704fa4918514cf8f818f72f6bb8b8de",
-    "tamanho":  19554201,
+    "sha256":  "05b133bcc64252ad48a495d80664f1ac8b03a1778b40b99ab3c55bf70ce851f5",
+    "tamanho":  19554881,
     "precos":  {
                    "3m":  5,
                    "6m":  8,
