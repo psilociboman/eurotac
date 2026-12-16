@@ -1,12 +1,12 @@
 {
-    "versao":  "0.29.2",
-    "build":  64,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.29.2/eurotac-0.29.2.apk",
+    "versao":  "0.29.3",
+    "build":  65,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.29.3/eurotac-0.29.3.apk",
     "novidades":  [
-                      "Stoneridge (experimental): a app tenta também a ligação Bluetooth dos tacógrafos DTCO e emparelha antes de pedir o cartão"
+                      "Stoneridge (experimental): a app tenta mais maneiras de pedir o cartão e o registo diz em que passo parou"
                   ],
-    "sha256":  "e3a343709a1612d0b5a93f87f30a07d17a507c257166986ecbaa921fab3fb2ce",
-    "tamanho":  19543941,
+    "sha256":  "369649637cb112124d70d83a682e39346704fa4918514cf8f818f72f6bb8b8de",
+    "tamanho":  19554201,
     "precos":  {
                    "3m":  5,
                    "6m":  8,
