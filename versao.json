@@ -1,12 +1,12 @@
 {
-    "versao":  "0.29.6",
-    "build":  68,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.29.6/eurotac-0.29.6.apk",
+    "versao":  "0.29.7",
+    "build":  69,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.29.7/eurotac-0.29.7.apk",
     "novidades":  [
-                      "O logotipo do primeiro ecrã já não aparece esticado e fica ao centro."
+                      "Stoneridge (experimental): a app passa a falar com o tacógrafo da maneira que ele pede, para conseguir pedir o cartão."
                   ],
-    "sha256":  "6d903f98acfcf6ec2ee31a28af7fe8b56a587bd7c1b2dc659b63acbeba2ef3fb",
-    "tamanho":  19664543,
+    "sha256":  "9ce7aaf23123e1e9df5a5b8bb85272f860da56d12e110ea7bcf5ec6a920a28a2",
+    "tamanho":  19667671,
     "precos":  {
                    "3m":  5,
                    "6m":  8,
