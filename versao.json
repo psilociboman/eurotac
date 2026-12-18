@@ -1,12 +1,14 @@
 {
-    "versao":  "0.29.7",
-    "build":  69,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.29.7/eurotac-0.29.7.apk",
+    "versao":  "0.31.0",
+    "build":  71,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.31.0/eurotac-0.31.0.apk",
     "novidades":  [
-                      "Stoneridge (experimental): a app passa a falar com o tacógrafo da maneira que ele pede, para conseguir pedir o cartão."
+                      "Ordenado: a meio do mês os líquidos contam só até hoje (o fixo pelos dias que já passaram, as diárias até hoje); por baixo, quanto dá se trabalhares até ao fim do mês.",
+                      "Valores do contrato: «Último dia na empresa». O mês da saída conta só até esse dia e os seguintes ficam a zero.",
+                      "Ordenado: o «Fixo até dia…» já não corta duas vezes num mês com menos dias pagos."
                   ],
-    "sha256":  "9ce7aaf23123e1e9df5a5b8bb85272f860da56d12e110ea7bcf5ec6a920a28a2",
-    "tamanho":  19667671,
+    "sha256":  "d6728f99dc8d51cb93a73579783996f20ea8885dd69921c2187a9a9eaa6424d8",
+    "tamanho":  19684163,
     "precos":  {
                    "3m":  5,
                    "6m":  8,
