@@ -1,14 +1,13 @@
 {
-    "versao":  "0.31.0",
-    "build":  71,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.31.0/eurotac-0.31.0.apk",
+    "versao":  "0.31.1",
+    "build":  72,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.31.1/eurotac-0.31.1.apk",
     "novidades":  [
-                      "Ordenado: a meio do mês os líquidos contam só até hoje (o fixo pelos dias que já passaram, as diárias até hoje); por baixo, quanto dá se trabalhares até ao fim do mês.",
-                      "Valores do contrato: «Último dia na empresa». O mês da saída conta só até esse dia e os seguintes ficam a zero.",
-                      "Ordenado: o «Fixo até dia…» já não corta duas vezes num mês com menos dias pagos."
+                      "Ordenado, mês da saída: os dias pagos vão até ao fim do descanso depois da última chegada (chegada + 45 h de repouso semanal + as compensações em falta do cartão), se não houver mais nada marcado.",
+                      "Ordenado: o «Fixo até dia…» mostra o último dia pago (ex.: saída a 9 com 8 dias pagos = dia 8)."
                   ],
-    "sha256":  "d6728f99dc8d51cb93a73579783996f20ea8885dd69921c2187a9a9eaa6424d8",
-    "tamanho":  19684163,
+    "sha256":  "9bcb2359ed7b5a38b16f6440971a7812b6e0bccceee689a56436d76bceedb78a",
+    "tamanho":  19695627,
     "precos":  {
                    "3m":  5,
                    "6m":  8,
