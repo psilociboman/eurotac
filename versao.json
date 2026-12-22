@@ -1,13 +1,12 @@
 {
-    "versao":  "0.32.0",
-    "build":  74,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.32.0/eurotac-0.32.0.apk",
+    "versao":  "0.33.0",
+    "build":  75,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.33.0/eurotac-0.33.0.apk",
     "novidades":  [
-                      "Pack €uroTAC + €uroBanPilot: as duas apps por um preço mais baixo (ecrã «Licença»).",
-                      "Ligação para a página €uroAPPs."
+                      "Prazos e avisos: avisa-te quando a renovação de cada documento abre, e outra vez antes do último dia para pedir."
                   ],
-    "sha256":  "0e7489ae872375a8afb271ea0cef9134f86a88a1d6b72d6d99b1a59e4aa6a7dd",
-    "tamanho":  19695659,
+    "sha256":  "4fff54255e7a375cd69fdb3fa05763d38df5afa601e09e1592ecaa32f915dafc",
+    "tamanho":  19697151,
     "precos":  {
                    "3m":  6,
                    "6m":  10,
