@@ -1,22 +1,23 @@
 {
-    "versao": "0.31.2",
-    "build": 73,
-    "link": "https://github.com/psilociboman/eurotac/releases/download/v0.31.2/eurotac-0.31.2.apk",
-    "novidades": [
-        "Preços das licenças com cêntimos no ecrã «Licença»."
-    ],
-    "sha256": "0cd581162e92d983b37885f79d5b10d9e2043c61567095690726b042bbb7586a",
-    "tamanho": 19692643,
-    "precos": {
-        "3m": 6,
-        "6m": 10,
-        "1a": 15
-    },
-    "whatsapp": "33768524453",
-    "email": "eurotac.app@gmail.com",
-    "precos_cent": {
-        "3m": 599,
-        "6m": 999,
-        "1a": 1499
-    }
+    "versao":  "0.32.0",
+    "build":  74,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.32.0/eurotac-0.32.0.apk",
+    "novidades":  [
+                      "Pack €uroTAC + €uroBanPilot: as duas apps por um preço mais baixo (ecrã «Licença»).",
+                      "Ligação para a página €uroAPPs."
+                  ],
+    "sha256":  "0e7489ae872375a8afb271ea0cef9134f86a88a1d6b72d6d99b1a59e4aa6a7dd",
+    "tamanho":  19695659,
+    "precos":  {
+                   "3m":  6,
+                   "6m":  10,
+                   "1a":  15
+               },
+    "whatsapp":  "33768524453",
+    "email":  "eurotac.app@gmail.com",
+    "precos_cent":  {
+                        "3m":  599,
+                        "6m":  999,
+                        "1a":  1499
+                    }
 }
