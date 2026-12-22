@@ -1,17 +1,22 @@
 {
-    "versao":  "0.31.2",
-    "build":  73,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.31.2/eurotac-0.31.2.apk",
-    "novidades":  [
-                      "Preços das licenças com cêntimos no ecrã «Licença»."
-                  ],
-    "sha256":  "0cd581162e92d983b37885f79d5b10d9e2043c61567095690726b042bbb7586a",
-    "tamanho":  19692643,
-    "precos":  {
-                   "3m":  5,
-                   "6m":  8,
-                   "1a":  12
-               },
-    "whatsapp":  "33768524453",
-    "email":  "eurotac.app@gmail.com"
+    "versao": "0.31.2",
+    "build": 73,
+    "link": "https://github.com/psilociboman/eurotac/releases/download/v0.31.2/eurotac-0.31.2.apk",
+    "novidades": [
+        "Preços das licenças com cêntimos no ecrã «Licença»."
+    ],
+    "sha256": "0cd581162e92d983b37885f79d5b10d9e2043c61567095690726b042bbb7586a",
+    "tamanho": 19692643,
+    "precos": {
+        "3m": 6,
+        "6m": 10,
+        "1a": 15
+    },
+    "whatsapp": "33768524453",
+    "email": "eurotac.app@gmail.com",
+    "precos_cent": {
+        "3m": 599,
+        "6m": 999,
+        "1a": 1499
+    }
 }
