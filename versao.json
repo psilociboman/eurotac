@@ -1,13 +1,12 @@
 {
-    "versao":  "0.31.1",
-    "build":  72,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.31.1/eurotac-0.31.1.apk",
+    "versao":  "0.31.2",
+    "build":  73,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.31.2/eurotac-0.31.2.apk",
     "novidades":  [
-                      "Ordenado, mês da saída: os dias pagos vão até ao fim do descanso depois da última chegada (chegada + 45 h de repouso semanal + as compensações em falta do cartão), se não houver mais nada marcado.",
-                      "Ordenado: o «Fixo até dia…» mostra o último dia pago (ex.: saída a 9 com 8 dias pagos = dia 8)."
+                      "Preços das licenças com cêntimos no ecrã «Licença»."
                   ],
-    "sha256":  "9bcb2359ed7b5a38b16f6440971a7812b6e0bccceee689a56436d76bceedb78a",
-    "tamanho":  19695627,
+    "sha256":  "0cd581162e92d983b37885f79d5b10d9e2043c61567095690726b042bbb7586a",
+    "tamanho":  19692643,
     "precos":  {
                    "3m":  5,
                    "6m":  8,
