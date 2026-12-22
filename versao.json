@@ -1,12 +1,16 @@
 {
-    "versao":  "0.33.0",
-    "build":  75,
-    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.33.0/eurotac-0.33.0.apk",
+    "versao":  "0.34.0",
+    "build":  77,
+    "link":  "https://github.com/psilociboman/eurotac/releases/download/v0.34.0/eurotac-0.34.0.apk",
     "novidades":  [
-                      "Prazos e avisos: avisa-te quando a renovação de cada documento abre, e outra vez antes do último dia para pedir."
+                      "Ordenado: tocar num dia abre um menu para escolher logo Int., Nac., Reg., Casa, Férias ou Baixa.",
+                      "Tacógrafo: com o DTCO escolhido, o Stoneridge passa para «Mudar» e o ecrã fica mais limpo.",
+                      "Mensagens: ao abrir, a app só procura respostas se já nos tiveres escrito.",
+                      "Ordenado: com a letra do telemóvel grande, os dias do calendário já não ficam cortados.",
+                      "O 1.º arranque e as Definições explicam melhor o que fica no telemóvel e o que a app envia."
                   ],
-    "sha256":  "4fff54255e7a375cd69fdb3fa05763d38df5afa601e09e1592ecaa32f915dafc",
-    "tamanho":  19697151,
+    "sha256":  "a6bc18821256e6e8a8176dda4c5ccd1df348b7ac837813f0ea719b400ab03aec",
+    "tamanho":  19711467,
     "precos":  {
                    "3m":  6,
                    "6m":  10,
