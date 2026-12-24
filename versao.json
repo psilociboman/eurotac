@@ -1,12 +1,12 @@
 {
-    "versao":  "0.34.5",
-    "build":  82,
-    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.34.5/eurotac-0.34.5.apk",
+    "versao":  "0.34.6",
+    "build":  83,
+    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.34.6/eurotac-0.34.6.apk",
     "novidades":  [
-                      "A página €uroAPPs vê-se melhor: cartão nas Definições e na «Licença», e um atalho no Tacógrafo que podes fechar."
+
                   ],
-    "sha256":  "375c1bff0d4ca31e9afa93ddd5a06280f47f1a1c8dd1f5c32ed23c1481ff38e0",
-    "tamanho":  19810451,
+    "sha256":  "73ac3cf6ff05c2ab17a8d2ac28ade292aaa6d17432812a8340a19ef91673d8ef",
+    "tamanho":  19824359,
     "precos":  {
                    "3m":  6,
                    "6m":  10,
