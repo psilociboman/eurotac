@@ -1,12 +1,12 @@
 {
-    "versao":  "0.34.8",
-    "build":  85,
-    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.34.8/eurotac-0.34.8.apk",
+    "versao":  "0.34.9",
+    "build":  86,
+    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.34.9/eurotac-0.34.9.apk",
     "novidades":  [
                       "Tacógrafo: no turno e nos totais do mês, cada palavra fica centrada com as horas e já não se cola à do lado"
                   ],
-    "sha256":  "b8a39c2086cb1ac0f09429b936d3f0444389f88020df1ab6ec6a4533ec63b215",
-    "tamanho":  19827603,
+    "sha256":  "5897b0a213c26df9078f5a2a5fb135afea0b31738f40a04779bd6b1f28da11ba",
+    "tamanho":  19828155,
     "precos":  {
                    "3m":  6,
                    "6m":  10,
