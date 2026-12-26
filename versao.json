@@ -1,13 +1,13 @@
 {
-    "versao":  "0.35.0",
-    "build":  87,
-    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.35.0/eurotac-0.35.0.apk",
+    "versao":  "0.36.0",
+    "build":  88,
+    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.36.0/eurotac-0.36.0.apk",
     "novidades":  [
-                      "«Pedir licença» sem sair da app: escolhes o plano, pagas e a licença chega sozinha, sem copiar nem colar",
-                      "Na primeira vez, a app pede-te o nome, o telemóvel e o email, para falarmos contigo se houver um problema"
+                      "Depois de pedires a licença, o telemóvel avisa-te quando ela chegar, mesmo com a app fechada (se deixares)",
+                      "«Notificações» nas Definições: vês se estão ligadas e podes ligá-las com um toque"
                   ],
-    "sha256":  "c130d1f1ee357a009939ada3fbf2514dde616ee583d068624cfc318d4572e690",
-    "tamanho":  19889603,
+    "sha256":  "d57932e882180114b9476b172865aeb158a54e7b2c3ed461b249e6591ae65363",
+    "tamanho":  19898875,
     "precos":  {
                    "3m":  6,
                    "6m":  10,
