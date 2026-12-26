@@ -1,12 +1,13 @@
 {
-    "versao":  "0.34.9",
-    "build":  86,
-    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.34.9/eurotac-0.34.9.apk",
+    "versao":  "0.35.0",
+    "build":  87,
+    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.35.0/eurotac-0.35.0.apk",
     "novidades":  [
-                      "Tacógrafo: no turno e nos totais do mês, cada palavra fica centrada com as horas e já não se cola à do lado"
+                      "«Pedir licença» sem sair da app: escolhes o plano, pagas e a licença chega sozinha, sem copiar nem colar",
+                      "Na primeira vez, a app pede-te o nome, o telemóvel e o email, para falarmos contigo se houver um problema"
                   ],
-    "sha256":  "5897b0a213c26df9078f5a2a5fb135afea0b31738f40a04779bd6b1f28da11ba",
-    "tamanho":  19828155,
+    "sha256":  "c130d1f1ee357a009939ada3fbf2514dde616ee583d068624cfc318d4572e690",
+    "tamanho":  19889603,
     "precos":  {
                    "3m":  6,
                    "6m":  10,
