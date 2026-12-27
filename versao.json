@@ -1,12 +1,12 @@
 {
-    "versao":  "0.39.1",
-    "build":  95,
-    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.39.1/eurotac-0.39.1.apk",
+    "versao":  "0.39.2",
+    "build":  96,
+    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.39.2/eurotac-0.39.2.apk",
     "novidades":  [
 
                   ],
-    "sha256":  "30ea43951ca7e4f1a00ea3b1842c4b80d033f108058ff975337e02479b07c8a9",
-    "tamanho":  21526667,
+    "sha256":  "c81064b6d77226d72e992a7c8908d61cd82d97da3eb0a20b632b712e7bd3b86b",
+    "tamanho":  21525703,
     "precos":  {
                    "3m":  6,
                    "6m":  10,
