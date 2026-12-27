@@ -1,12 +1,12 @@
 {
-    "versao":  "0.38.1",
-    "build":  92,
-    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.38.1/eurotac-0.38.1.apk",
+    "versao":  "0.38.2",
+    "build":  93,
+    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.38.2/eurotac-0.38.2.apk",
     "novidades":  [
-                      "Contrato de Espanha também em Navarra, País Basco, Ceuta e Melilla: escreve a percentagem de IRPF da tua nómina"
+                      "Contrato de Espanha com IRPF de Navarra: as dietas usam os limites sem imposto de lá"
                   ],
-    "sha256":  "50501aeff632334894ad6d3433f080df3af73d489e4e00a157768342f8479595",
-    "tamanho":  20860063,
+    "sha256":  "2172259826316abccb60782fcad616926c6db22ae66dc167430a431cbbd4911f",
+    "tamanho":  20863451,
     "precos":  {
                    "3m":  6,
                    "6m":  10,
@@ -15,7 +15,7 @@
     "whatsapp":  "33768524453",
     "email":  "euroappspt@gmail.com",
     "novidades_en":  [
-                         "Contracts in Spain now also in Navarre, the Basque Country, Ceuta and Melilla: enter the IRPF percentage from your payslip"
+                         "Contracts in Spain with Navarre IRPF: allowances now use the tax-free limits that apply there"
                      ],
     "precos_cent":  {
                         "3m":  599,
