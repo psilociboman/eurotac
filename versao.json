@@ -1,13 +1,15 @@
 {
-    "versao":  "0.36.0",
-    "build":  88,
-    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.36.0/eurotac-0.36.0.apk",
+    "versao":  "0.37.0",
+    "build":  89,
+    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.37.0/eurotac-0.37.0.apk",
     "novidades":  [
-                      "Depois de pedires a licença, o telemóvel avisa-te quando ela chegar, mesmo com a app fechada (se deixares)",
-                      "«Notificações» nas Definições: vês se estão ligadas e podes ligá-las com um toque"
+                      "A app também fala inglês: escolhe em Definições → «Idioma · Language». Os pedidos de licença e o PDF para a empresa ficam em português",
+                      "€uroTAC is now in English too: Settings (Definições), «Idioma · Language»",
+                      "[en]",
+                      "The app now speaks English too: choose it in Settings → “Idioma · Language”. Licence requests and the PDF for the company stay in Portuguese"
                   ],
-    "sha256":  "d57932e882180114b9476b172865aeb158a54e7b2c3ed461b249e6591ae65363",
-    "tamanho":  19898875,
+    "sha256":  "b99c9edda5f903c0dc4adbe18d6f569dc19c1c4135b86a900d81802df2937949",
+    "tamanho":  20743547,
     "precos":  {
                    "3m":  6,
                    "6m":  10,
