@@ -1,12 +1,13 @@
 {
-    "versao":  "0.37.1",
-    "build":  90,
-    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.37.1/eurotac-0.37.1.apk",
+    "versao":  "0.38.0",
+    "build":  91,
+    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.38.0/eurotac-0.38.0.apk",
     "novidades":  [
-                      "Muda a língua da app (português ou inglês) com um toque na bandeira, no topo de todos os ecrãs"
+                      "Ordenado com as leis de Espanha: escolhe o país do contrato, copia os valores da tua nómina e vê o líquido, os descontos e as dietas",
+                      "Compara a nómina que recebeste com a calculada, linha a linha"
                   ],
-    "sha256":  "52b0654132acc774b0e1258157254946c10432d0533f62053c20b50f579a26f1",
-    "tamanho":  20750407,
+    "sha256":  "0ea7fff0b85cd54389659ece6c1b91f5d345eaab29754805cc6af6b1f1b92b07",
+    "tamanho":  20860059,
     "precos":  {
                    "3m":  6,
                    "6m":  10,
@@ -15,7 +16,8 @@
     "whatsapp":  "33768524453",
     "email":  "euroappspt@gmail.com",
     "novidades_en":  [
-                         "Change the app language (Portuguese or English) with a tap on the flag, at the top of every screen"
+                         "Pay with the laws of Spain: choose the contract country, copy the values from your payslip (nómina) and see the net pay, deductions and allowances",
+                         "Compare the payslip you received with the calculated one, line by line"
                      ],
     "precos_cent":  {
                         "3m":  599,
