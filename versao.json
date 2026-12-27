@@ -1,12 +1,12 @@
 {
-    "versao":  "0.40.0",
-    "build":  97,
-    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.40.0/eurotac-0.40.0.apk",
+    "versao":  "0.40.1",
+    "build":  98,
+    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.40.1/eurotac-0.40.1.apk",
     "novidades":  [
-                      "Ao abrir, um ecrã novo mostra o que guardamos, e és tu que escolhes se ajudas com as estatísticas"
+
                   ],
-    "sha256":  "308ac3f4afeba7d8a2388ae483af3df1e4c61af8b339c091a235da305168cd6c",
-    "tamanho":  21570831,
+    "sha256":  "5b6fd99e40a3d0c745b3fb84e656aff4869b9a6c1a41746142fbb5372eb33c7c",
+    "tamanho":  21570935,
     "precos":  {
                    "3m":  6,
                    "6m":  10,
@@ -14,9 +14,6 @@
                },
     "whatsapp":  "33768524453",
     "email":  "euroappspt@gmail.com",
-    "novidades_en":  [
-                         "When you open the app, a new screen shows what we keep, and you choose whether to help with statistics"
-                     ],
     "precos_cent":  {
                         "3m":  599,
                         "6m":  999,
