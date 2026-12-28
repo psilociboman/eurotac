@@ -1,12 +1,13 @@
 {
-    "versao":  "0.40.1",
-    "build":  98,
-    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.40.1/eurotac-0.40.1.apk",
+    "versao":  "0.41.0",
+    "build":  99,
+    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.41.0/eurotac-0.41.0.apk",
     "novidades":  [
-
+                      "Ordenado para quem faz só nacional ou ibérico: escolhe o tipo de transporte nos Valores do contrato e a app usa as regras certas",
+                      "Dormes em casa todos os dias? O calendário conta as refeições pelas horas do cartão, em vez da diária"
                   ],
-    "sha256":  "5b6fd99e40a3d0c745b3fb84e656aff4869b9a6c1a41746142fbb5372eb33c7c",
-    "tamanho":  21570935,
+    "sha256":  "a05363ab02da78fb5a89221e3037955a0b8c4129708dcc929d4d8aba0916920a",
+    "tamanho":  21643791,
     "precos":  {
                    "3m":  6,
                    "6m":  10,
@@ -14,6 +15,10 @@
                },
     "whatsapp":  "33768524453",
     "email":  "euroappspt@gmail.com",
+    "novidades_en":  [
+                         "Pay for drivers who only do national or Iberian work: choose the type of transport in Contract values and the app uses the right rules",
+                         "Do you sleep at home every day? The calendar counts meals by the times on the card, instead of the daily allowance"
+                     ],
     "precos_cent":  {
                         "3m":  599,
                         "6m":  999,
