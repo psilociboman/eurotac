@@ -1,12 +1,12 @@
 {
-    "versao":  "0.41.1",
-    "build":  100,
-    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.41.1/eurotac-0.41.1.apk",
+    "versao":  "0.42.0",
+    "build":  101,
+    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.42.0/eurotac-0.42.0.apk",
     "novidades":  [
-
+                      "A app já está em alemão: escolhe a língua na bandeira, no topo de todos os ecrãs"
                   ],
-    "sha256":  "bd4a48c8eca62609afeee53a3f180b09be60ee6351571f5c0e6960896d6f45d5",
-    "tamanho":  21646227,
+    "sha256":  "81a6b7127ad8e3f77f15735c890007784989801f5d857b12ed0d7691b374188e",
+    "tamanho":  21806931,
     "precos":  {
                    "3m":  6,
                    "6m":  10,
@@ -14,6 +14,9 @@
                },
     "whatsapp":  "33768524453",
     "email":  "euroappspt@gmail.com",
+    "novidades_en":  [
+                         "The app is now in German: choose the language with the flag, at the top of every screen"
+                     ],
     "precos_cent":  {
                         "3m":  599,
                         "6m":  999,
