@@ -1,14 +1,12 @@
 {
-    "versao":  "0.43.1",
-    "build":  104,
-    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.43.1/eurotac-0.43.1.apk",
+    "versao":  "0.43.2",
+    "build":  105,
+    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.43.2/eurotac-0.43.2.apk",
     "novidades":  [
-                      "Mudaste de telemóvel? A tua licença passa para ele sozinha",
-                      "A licença confirma-se pela internet: liga-te pelo menos uma vez por mês",
-                      "Descarga por Bluetooth: a app fala primeiro com a parte certa do tacógrafo e, se ele não responder, tenta a outra"
+                      "«Pedir licença» passa a estar logo no início do ecrã Licença"
                   ],
-    "sha256":  "d1b47466f181b4c2ebc2163dc9c8986d6f79fadc889a39b6aac8ef53508befd1",
-    "tamanho":  20088879,
+    "sha256":  "7a577e54e8fe1f0019e1125928da67bda8790855c886fee5ee9597ec1642a13c",
+    "tamanho":  20091475,
     "precos":  {
                    "3m":  6,
                    "6m":  10,
@@ -17,9 +15,7 @@
     "whatsapp":  "33768524453",
     "email":  "euroappspt@gmail.com",
     "novidades_en":  [
-                         "New phone? Your licence moves to it on its own",
-                         "The licence is confirmed online: connect at least once a month",
-                         "Bluetooth download: the app talks to the right part of the tachograph first and, if it does not answer, tries the other one"
+                         "“Request licence” is now at the top of the Licence screen"
                      ],
     "precos_cent":  {
                         "3m":  599,
