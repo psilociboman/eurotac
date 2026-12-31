@@ -1,12 +1,12 @@
 {
-    "versao":  "0.45.1",
-    "build":  108,
-    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.45.1/eurotac-0.45.1.apk",
+    "versao":  "0.46.0",
+    "build":  109,
+    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.46.0/eurotac-0.46.0.apk",
     "novidades":  [
-
+                      "A app já está em húngaro: escolhe o idioma na bandeira, no topo de todos os ecrãs"
                   ],
-    "sha256":  "48210431b5a36570b1f65c5bd38afffe0a1551a688c403a0cdf202b300c0e496",
-    "tamanho":  20392627,
+    "sha256":  "11c21bd1cfebe8160fa83657beff32cf77338c065061c45cefcd949763b56258",
+    "tamanho":  20548051,
     "precos":  {
                    "3m":  6,
                    "6m":  10,
@@ -14,6 +14,9 @@
                },
     "whatsapp":  "33768524453",
     "email":  "euroappspt@gmail.com",
+    "novidades_en":  [
+                         "The app is now in Hungarian: choose the language with the flag, at the top of every screen"
+                     ],
     "precos_cent":  {
                         "3m":  599,
                         "6m":  999,
