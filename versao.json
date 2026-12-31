@@ -1,12 +1,12 @@
 {
-    "versao":  "0.43.2",
-    "build":  105,
-    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.43.2/eurotac-0.43.2.apk",
+    "versao":  "0.44.0",
+    "build":  106,
+    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.44.0/eurotac-0.44.0.apk",
     "novidades":  [
-                      "«Pedir licença» passa a estar logo no início do ecrã Licença"
+                      "A app já está em ucraniano: escolhe a língua na bandeira, no topo de todos os ecrãs"
                   ],
-    "sha256":  "7a577e54e8fe1f0019e1125928da67bda8790855c886fee5ee9597ec1642a13c",
-    "tamanho":  20091475,
+    "sha256":  "c70a61122dc30f9f68be9cde1a4275a52b7d594ffbf6832cdf9839507e0aa075",
+    "tamanho":  20245463,
     "precos":  {
                    "3m":  6,
                    "6m":  10,
@@ -15,7 +15,7 @@
     "whatsapp":  "33768524453",
     "email":  "euroappspt@gmail.com",
     "novidades_en":  [
-                         "“Request licence” is now at the top of the Licence screen"
+                         "The app is now in Ukrainian: choose the language with the flag, at the top of every screen"
                      ],
     "precos_cent":  {
                         "3m":  599,
