@@ -1,12 +1,12 @@
 {
-    "versao":  "0.44.0",
-    "build":  106,
-    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.44.0/eurotac-0.44.0.apk",
+    "versao":  "0.45.0",
+    "build":  107,
+    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.45.0/eurotac-0.45.0.apk",
     "novidades":  [
-                      "A app já está em ucraniano: escolhe a língua na bandeira, no topo de todos os ecrãs"
+                      "A app já está em búlgaro: escolhe a língua na bandeira, no topo de todos os ecrãs"
                   ],
-    "sha256":  "c70a61122dc30f9f68be9cde1a4275a52b7d594ffbf6832cdf9839507e0aa075",
-    "tamanho":  20245463,
+    "sha256":  "d6dd6f035c747fd16e76a628bcb691bc389e20cc46e4a798bec649816e1cbada",
+    "tamanho":  20392507,
     "precos":  {
                    "3m":  6,
                    "6m":  10,
@@ -15,7 +15,7 @@
     "whatsapp":  "33768524453",
     "email":  "euroappspt@gmail.com",
     "novidades_en":  [
-                         "The app is now in Ukrainian: choose the language with the flag, at the top of every screen"
+                         "The app is now in Bulgarian: choose the language with the flag, at the top of every screen"
                      ],
     "precos_cent":  {
                         "3m":  599,
