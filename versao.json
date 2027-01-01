@@ -1,13 +1,12 @@
 {
-    "versao":  "0.52.0",
-    "build":  117,
-    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.52.0/eurotac-0.52.0.apk",
+    "versao":  "0.53.0",
+    "build":  118,
+    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.53.0/eurotac-0.53.0.apk",
     "novidades":  [
-                      "O ordenado também com contrato da Roménia, em lei: escolhe o país nos Valores do contrato",
-                      "Contrato da Polónia: a app avisa quando o acumulado do ano ainda tem um câmbio provisório"
+                      "O ordenado também com contrato da Bulgária: escolhe o país nos Valores do contrato"
                   ],
-    "sha256":  "f4828284f228b9d127516255dbfcfab32a8b23030e1bfc2c62bf154234525279",
-    "tamanho":  21579159,
+    "sha256":  "80ed4bce0bd17cbe464480f50dc426b787674ba35896a2d3722992310ce876aa",
+    "tamanho":  21773567,
     "precos":  {
                    "3m":  6,
                    "6m":  10,
@@ -16,8 +15,7 @@
     "whatsapp":  "33768524453",
     "email":  "euroappspt@gmail.com",
     "novidades_en":  [
-                         "Your pay with a Romanian contract too, in lei: choose the country in Contract values",
-                         "Contract in Poland: the app tells you when the year-to-date total still has a provisional exchange rate"
+                         "Your pay with a Bulgarian contract too: choose the country in Contract values"
                      ],
     "precos_cent":  {
                         "3m":  599,
