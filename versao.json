@@ -1,12 +1,12 @@
 {
-    "versao":  "0.47.1",
-    "build":  112,
-    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.47.1/eurotac-0.47.1.apk",
+    "versao":  "0.50.0",
+    "build":  115,
+    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.50.0/eurotac-0.50.0.apk",
     "novidades":  [
-                      "A app já está em checo: escolhe o idioma na bandeira, no topo de todos os ecrãs"
+                      "A app já está em neerlandês, em eslovaco e em lituano: escolhe o idioma na bandeira, no topo de todos os ecrãs"
                   ],
-    "sha256":  "0af183707d2c2dca3be2091408960e5eda5a8851af0d327f07804355c30aba29",
-    "tamanho":  20684807,
+    "sha256":  "5ea0f2d044b6810abf5671750df7dd93d926d022bdaecf49e804496ad4974389",
+    "tamanho":  21120623,
     "precos":  {
                    "3m":  6,
                    "6m":  10,
@@ -15,7 +15,7 @@
     "whatsapp":  "33768524453",
     "email":  "euroappspt@gmail.com",
     "novidades_en":  [
-                         "The app is now in Czech: choose the language with the flag, at the top of every screen"
+                         "The app is now in Dutch, Slovak and Lithuanian: choose the language with the flag, at the top of every screen"
                      ],
     "precos_cent":  {
                         "3m":  599,
