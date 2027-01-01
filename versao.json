@@ -1,12 +1,12 @@
 {
-    "versao":  "0.50.0",
-    "build":  115,
-    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.50.0/eurotac-0.50.0.apk",
+    "versao":  "0.51.0",
+    "build":  116,
+    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.51.0/eurotac-0.51.0.apk",
     "novidades":  [
-                      "A app já está em neerlandês, em eslovaco e em lituano: escolhe o idioma na bandeira, no topo de todos os ecrãs"
+                      "O ordenado também com contrato da Polónia, em zlotys: escolhe o país nos Valores do contrato"
                   ],
-    "sha256":  "5ea0f2d044b6810abf5671750df7dd93d926d022bdaecf49e804496ad4974389",
-    "tamanho":  21120623,
+    "sha256":  "50b008851a9d0c74672a9d2180d439de308786ea38451cc2a5e9af8aa00c108e",
+    "tamanho":  21365315,
     "precos":  {
                    "3m":  6,
                    "6m":  10,
@@ -15,7 +15,7 @@
     "whatsapp":  "33768524453",
     "email":  "euroappspt@gmail.com",
     "novidades_en":  [
-                         "The app is now in Dutch, Slovak and Lithuanian: choose the language with the flag, at the top of every screen"
+                         "Your pay with a Polish contract too, in zlotys: choose the country in Contract values"
                      ],
     "precos_cent":  {
                         "3m":  599,
