@@ -1,12 +1,12 @@
 {
-    "versao":  "0.53.0",
-    "build":  118,
-    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.53.0/eurotac-0.53.0.apk",
+    "versao":  "0.53.1",
+    "build":  119,
+    "link":  "https://github.com/euroapps/eurotac/releases/download/v0.53.1/eurotac-0.53.1.apk",
     "novidades":  [
-                      "O ordenado também com contrato da Bulgária: escolhe o país nos Valores do contrato"
+                      "Com contrato de outro país, os dias e as horas passam a ser os desse país, e não os de Portugal"
                   ],
-    "sha256":  "80ed4bce0bd17cbe464480f50dc426b787674ba35896a2d3722992310ce876aa",
-    "tamanho":  21773567,
+    "sha256":  "70b823b92147ef51fbbb0373a3266301413bef40fd004b6fc262d25836429b75",
+    "tamanho":  21788771,
     "precos":  {
                    "3m":  6,
                    "6m":  10,
@@ -15,7 +15,7 @@
     "whatsapp":  "33768524453",
     "email":  "euroappspt@gmail.com",
     "novidades_en":  [
-                         "Your pay with a Bulgarian contract too: choose the country in Contract values"
+                         "With a contract from another country, days and times now follow that country, not Portugal"
                      ],
     "precos_cent":  {
                         "3m":  599,
